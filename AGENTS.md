@@ -1,8 +1,5 @@
-# AGENTS.md
-This file provides guidance to AI agents when working with code in this repository.
+# Z-Anatomy
 
-## Project Overview
-This repository contains the models, materials, and shaders from the Z-Anatomy public repository and adds its own custom assets and scripts for use in the VIRTOSHA Research project.
+This package supplies anatomy models, materials, prefabs, scenes and shader graphs to VIRTOSHA. Clipping and stamping support lives in Shaders/. Inspect the consuming project for the scripts that drive shader parameters. Preserve material and prefab references, Unity asset GUIDs and the package's license and attribution.
 
-### Shader Clipping
-The main add-on to the original Z-Anatomy are scripts and shaders that allow clipping of materials for a realistic cutting and drilling visualization.
+For a shader or material change, inspect a representative consuming scene with clipping enabled and disabled. Record which render pipeline and platform you checked. See README.md for package contents.

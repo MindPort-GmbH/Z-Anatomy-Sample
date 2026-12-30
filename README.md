@@ -1,3 +1,3 @@
 # Z-Anatomy
-This Repo contains the models, materials and shaders from Z-Anatomy. It does not contain any functionality.
-It is mend to be used by as package or submodule for VIRTOSHA.
+
+This Unity package supplies anatomy models, materials, prefabs, scenes and shader graphs for VIRTOSHA. The Shaders directory includes clipping and stamping graphs. Open the consuming project to inspect the scripts and scene settings that drive those effects. See [the package license](LICENSE.md) for attribution and reuse terms.
